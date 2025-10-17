@@ -1,0 +1,17 @@
+package arrays_strings_hashtables.twosum;
+
+/*
+* Dado un array de números enteros y un target, retorna los índices de dos números cuya suma sea igual al target.
+* Puedes asumir que hay solamente una solución.
+*
+*  Ejemplo 1
+    Input: nums = [9, 2, 5, 6], target = 7
+    Output: [1, 2]
+    Explicación: nums[1] + nums[2] == 7, devolvemos [1, 2].
+
+* Ejemplo 2
+    Input: nums = [9, 2, 5, 6], target = 100
+    Output: null
+* */
+public class TwoSum {
+}
